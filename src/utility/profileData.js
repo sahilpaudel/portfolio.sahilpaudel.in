@@ -19,4 +19,8 @@ export const profiles = [
     name: "Youtube",
     url: "https://youtube.com/@thehighpaudelverse?sub_confirmation=1",
   },
+  {
+    name: "EngineBogie",
+    url: "https://enginebogie.com/u/thehighpaudel/offerings/VIDEO_SESSION/735/mock-interviews-cum-discussion",
+  },
 ]

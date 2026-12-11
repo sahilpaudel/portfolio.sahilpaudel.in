@@ -1,5 +1,35 @@
 export const projects = [
   {
+    name: "Hercules (Execution Service)",
+    company: "AiDash",
+    stack: ["Java", "Spring Boot", "PostgreSQL", "Redis", "AWS Kinesis", "OpenSearch"],
+    logo: "aidash.jpeg",
+    contribution: "State-Machine Execution Engine",
+    description:
+      "Built a state-machine engine executing programs, tasks, and work items from versioned JSON definitions. Supports single and bulk transitions with full audit trails, publishing reliable domain events to AWS Kinesis via a transactional outbox.",
+    year: 2026
+  },
+  {
+    name: "Helios (Orchestrator Service)",
+    company: "AiDash",
+    stack: ["Java", "Spring Boot", "Temporal", "AWS Kinesis", "OpenSearch", "Redis"],
+    logo: "aidash.jpeg",
+    contribution: "Temporal Workflow Orchestration",
+    description:
+      "Designed the async compute layer consuming state-machine events from AWS Kinesis to drive Temporal workflows across work import, bidding, bid export, data onboarding, and program completion. Built compensating rollbacks for failed steps alongside replay-safe workflow execution.",
+    year: 2026
+  },
+  {
+    name: "Hydra (Registry Service)",
+    company: "AiDash",
+    stack: ["Java", "Spring Boot", "PostgreSQL", "Redis"],
+    logo: "aidash.jpeg",
+    contribution: "Config & Registry Plane",
+    description:
+      "Contributed to a CQRS-based registry serving as the source of truth for tenant configs, field catalogs, program manifests, and state-machine definitions. Separated read-heavy query paths from write APIs, and added authentication via the internal user-management service with role-based access control for state machines.",
+    year: 2026
+  },
+  {
     name: "Thyrocare LIMS Migration",
     company: "PharmEasy",
     stack: ["Java", "Spring Boot", "Kafka", "Redis", "MySQL", "AWS"],
